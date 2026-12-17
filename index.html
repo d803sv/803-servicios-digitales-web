@@ -81,15 +81,7 @@ document.getElementById('sendWhatsApp').addEventListener('click',()=>{
  statusBox.textContent='Abriendo WhatsApp. Revisa el mensaje y pulsa enviar para completar la solicitud.';
  window.open('https://wa.me/34621048710?text='+encodeURIComponent(messageText(d)),'_blank','noopener');
 });
-document.getElementById('sendEmail').addEventListener('click',()=>{
- const d=getData();if(!d)return;
- const subject='Solicitud de presupuesto web - '+d.service;
- const body=messageText(d);
- const url='mailto:'+email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
- statusBox.textContent='Abriendo tu aplicación de correo. Revisa el mensaje y pulsa enviar para completar la solicitud.';
- window.location.href=url;
-});
-document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service;}));
+form.addEventListener('submit',(event)=>{\n if(!getData()){event.preventDefault();return;}\n statusBox.textContent='Enviando tu solicitud de presupuesto…';\n});\ndocument.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service;}));
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body></html>
