@@ -42,10 +42,10 @@
 <div class="step"><strong>04 · ENTREGA</strong><h3>Revisas y recibes</h3><p>Hacemos la revisión acordada y entregamos el trabajo.</p></div>
 </div></div></section>
 <section class="section soft" id="proyectos"><div class="wrap"><div class="demo"><div><span class="eyebrow">Diseño práctico · Objetivos reales</span><h2>Tu próximo proyecto puede empezar aquí.</h2><p>Cuéntanos qué quieres mejorar y prepararemos una propuesta ajustada a tu negocio.</p></div><a class="btn" href="#contacto">Hablar con 803 →</a></div></div></section>
-<section class="section" id="contacto"><div class="wrap"><div class="section-head"><span class="kicker">Hablemos de tu proyecto</span><h2>Cuéntanos qué necesita tu negocio.</h2><p>Elige cómo quieres enviarnos tu solicitud. WhatsApp es la vía más directa.</p></div><div class="contact-grid">
+<section class="section" id="contacto"><div class="wrap"><div class="section-head"><span class="kicker">Hablemos de tu proyecto</span><h2>Cuéntanos qué necesita tu negocio.</h2><p>Para solicitar presupuesto, utiliza nuestro formulario y envíanos los datos directamente por WhatsApp.</p></div><div class="contact-grid">
 <aside class="contact-info"><h3>Contacto directo</h3><p>Estamos aquí para ayudarte a encontrar una solución digital práctica.</p><div class="contact-row"><small>WhatsApp Business</small><a href="https://wa.me/34621048710" target="_blank" rel="noopener">+34 621 048 710</a></div><div class="contact-row"><small>Correo electrónico</small><a href="mailto:803serviciosdigitales@gmail.com">803serviciosdigitales@gmail.com</a></div><div class="contact-row"><small>Atención</small><span>Lunes a viernes · 9:00–18:00</span></div><p style="font-size:11px;margin-top:20px">Presupuestos sin compromiso. Los trabajos comienzan tras aceptar el alcance y las condiciones.</p></aside>
-<div class="formbox"><h3>Solicitud de presupuesto</h3><p>Rellena los datos básicos y elige el canal de envío.</p>
-<form id="leadForm" action="https://formsubmit.co/803serviciosdigitales@gmail.com" method="POST"><input type="hidden" name="_subject" value="Nueva solicitud desde 803 Servicios Digitales"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<div class="formbox"><h3>Solicitud de presupuesto</h3><p>Rellena los datos básicos y continúa por WhatsApp para enviar tu solicitud.</p>
+<form id="leadForm">
 <div class="fields">
 <div class="field"><label for="name">Nombre *</label><input id="name" name="name" autocomplete="name" required maxlength="80" placeholder="Tu nombre"></div>
 <div class="field"><label for="business">Negocio (opcional)</label><input id="business" name="business" autocomplete="organization" maxlength="100" placeholder="Nombre del negocio"></div>
@@ -54,12 +54,12 @@
 <div class="field full"><label for="message">Cuéntanos brevemente qué necesitas *</label><textarea id="message" name="message" required maxlength="1500" placeholder="Qué hace tu negocio, qué necesitas y cualquier detalle importante."></textarea></div>
 </div>
 <label class="consent"><input type="checkbox" id="consent" name="consentimiento" value="Aceptado" required><span>He leído la <a href="#privacidad" style="text-decoration:underline">información de privacidad</a> y acepto que 803 Servicios Digitales utilice estos datos para responder a mi solicitud. *</span></label>
-<div class="form-actions"><button class="btn" type="button" id="sendWhatsApp">Enviar por WhatsApp ↗</button><button class="btn dark" type="submit" id="sendEmail">Enviar solicitud por correo ↗</button></div>
+<div class="form-actions"><button class="btn" type="button" id="sendWhatsApp">Solicitar presupuesto por WhatsApp ↗</button></div>
 <div class="status" id="formStatus" role="status" aria-live="polite"></div>
-<div class="fineprint">WhatsApp abre una conversación con el mensaje preparado. El formulario envía la solicitud a nuestro correo mediante FormSubmit. La primera vez, el titular de la dirección tendrá que confirmar la activación desde el mensaje que reciba.</div>
+<div class="fineprint">WhatsApp abrirá una conversación con tu solicitud preparada. Revisa el mensaje y pulsa enviar para hacérnoslo llegar. El correo electrónico queda disponible para consultas generales.</div>
 </form>
 </div></div>
-<div class="legal" id="privacidad"><strong>Información básica de privacidad:</strong> los datos del formulario se utilizarán únicamente para gestionar y responder a la solicitud de presupuesto. Si eliges WhatsApp, se abrirá la aplicación de WhatsApp y el envío dependerá de tu confirmación. Si envías el formulario, los datos se transmitirán a FormSubmit para que los remita a 803serviciosdigitales@gmail.com. FormSubmit actúa como proveedor externo y puede conservar los envíos durante un máximo de 30 días según su documentación. La primera recepción requiere activar la dirección desde un correo de confirmación. No envíes datos sensibles. Antes de publicar la web y captar solicitudes, esta información deberá completarse con la identidad legal y datos de contacto del responsable, plazos de conservación, derechos y demás información exigida por la normativa aplicable.</div>
+<div class="legal" id="privacidad"><strong>Información básica de privacidad:</strong> los datos que introduzcas en el formulario se utilizarán únicamente para preparar y gestionar tu solicitud de presupuesto. Al pulsar el botón, se abrirá WhatsApp con el mensaje preparado; el envío solo se realizará cuando lo confirmes desde esa aplicación. WhatsApp tratará los datos conforme a sus propias condiciones y política de privacidad. No envíes datos sensibles. Antes de publicar la web y captar solicitudes, esta información deberá completarse con la identidad legal y datos de contacto del responsable, plazos de conservación, derechos y demás información exigida por la normativa aplicable.</div>
 </div></section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><div><b>803 SERVICIOS DIGITALES</b><br>Soluciones digitales para negocios.</div><div>WhatsApp: <a href="https://wa.me/34621048710">+34 621 048 710</a><br>Email: <a href="mailto:803serviciosdigitales@gmail.com">803serviciosdigitales@gmail.com</a></div><div>© <span id="year"></span> 803 Servicios Digitales</div></div></footer>
@@ -80,10 +80,6 @@ document.getElementById('sendWhatsApp').addEventListener('click',()=>{
  const d=getData();if(!d)return;
  statusBox.textContent='Abriendo WhatsApp. Revisa el mensaje y pulsa enviar para completar la solicitud.';
  window.open('https://wa.me/34621048710?text='+encodeURIComponent(messageText(d)),'_blank','noopener');
-});
-form.addEventListener('submit',(event)=>{
- if(!getData()){event.preventDefault();return;}
- statusBox.textContent='Enviando tu solicitud de presupuesto…';
 });
 document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service;}));
 document.getElementById('year').textContent=new Date().getFullYear();
