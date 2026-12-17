@@ -26,4 +26,4 @@ Las tarifas visibles son precios iniciales orientativos. Confirmar alcance, impu
 
 ## Despliegue
 
-Conectar este repositorio a Vercel y configurar el proyecto para desplegar la rama `desarrollo-web` como Preview. No cambiar el dominio ni la web de producción hasta que el usuario apruebe expresamente la versión final.
+Repositorio conectado al proyecto Vercel `803-servicios-digitales-web` del equipo `d803sv-9225`. La rama de producción configurada es `main`; el trabajo se realiza en `desarrollo-web`, que debe generar despliegues Preview. No cambiar el dominio ni la web de producción hasta que el usuario apruebe expresamente la versión final.
